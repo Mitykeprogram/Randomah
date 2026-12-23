@@ -193,7 +193,7 @@ nav>a::after,.drop summary::before{display:none}
 
 /* Címkék és megosztás */
 .badges{display:flex;flex-wrap:wrap;gap:6px}
-.pin.new{background:#1fbf6b;color:#04240f}
+.pin.new{background:#b90404;color:#ffffff}
 .pin.wip{background:#e9efff;color:var(--deep)}
 .share{display:inline-block;font-size:.78rem;font-weight:600;background:none;color:var(--deep);border:1px solid var(--deep);border-radius:6px;padding:5px 9px;cursor:pointer}
 .share:hover{background:var(--soft)}
