@@ -12,10 +12,14 @@ const VEHICLES = [
     note: "A mod a SIE-954 Rendszámú autóbuszt tartalmazza, helyeken a busz nem valós kivitelezésű, de ettől függetlenül reméljük majd tetszik nektek! -- Amennyiben tömeges hibát észleletek jelezzétek felém privátban, mert hibák jelentkezhetnek!", image: "SIE954.png", link: "https://mega.nz/file/6FwXgKBa#Q0wLVNlobWpZqWbVuPl7NqW39UzetjIwwOHoX1KCfzA" },
   { pinned: false, name: "Volvo 7700 - JKM-656", version: "Festés", authors: "TT285", updated: "2026.08.23",
     note: "Szeretném közzétenni első érdembeli OMSI 2 festésmet, ami a JKM-656 rendszámú Volvo 7000 autóbuszt tartalmazza.", image: "JKM656.png", link: "https://mega.nz/file/7EhlQKwL#hcceNEjUdTVTqcCNjHcHSOywt0kuVaBUOizffMw_1ow" },
+  { pinned: false, name: "Mercedes-Benz - PEJ-453", version: "Festés", authors: "TT285", updated: "2026.12.23",
+    note: "Szeretném közzétenni harmadik érdembeli OMSI 2 festésmet, ami a PEJ-453 rendszámú Mercedes-Benz Citaro autóbuszt tartalmazza.", image: "PEJ453.png", link: "https://mega.nz/file/nbxFAABA#Du6xBg2ngGBwofzWTzu7KnHvqkd4TRUQSyg12ULhnmg" },
   { pinned: false, name: "Neoman - MRP-072", version: "Festés", authors: "Mityke", updated: "2026.10.14",
     note: "A modifikáció kizárólag a Festést tartalmazza, egyéb modifikáció nem érhető el jelenleg.", image: "MRP072.png", link: "https://mega.nz/file/CZ41HRKY#3Bg17MEKAJi_O2JqNOioFv0YgMJqjBJKE5rdweANKqY" },  
-  { pinned: true, name: "Volvo - LMG Series (LMG-140)", version: "Módosítás (DLC-re)", authors: "Mityke", trailer: "https://www.youtube.com/watch?v=b45Clvc8eQ4&t=19s", updated: " Készül. ",
+  { pinned: false, name: "Volvo - LMG Series (LMG-140)", version: "Módosítás (DLC-re)", authors: "Mityke", trailer: "https://www.youtube.com/watch?v=b45Clvc8eQ4&t=19s", updated: " Készül. ",
     note: "WIP", images: ["LMG140.png", "LMG140-2.png"], link: "" },  
+  { pinned: true, name: "Mercedes-Benz Intouro II. (NAJ - PBE széria)", version: "Módosítás (DLC-re)", authors: "BöbeBoba", trailer: "https://youtu.be/cFpNdWxBAsk?is=_CMg_kGrjKMNaNxS", updated: " Készül. ",
+    note: "WIP", images: ["NAJPBE6.png", "NAJPBE7.png", "NAJPBE3.png", "NAJPBE8.png", "NAJPBE4.png", ], link: "" },  
 ];
 
 const MAPS = [
